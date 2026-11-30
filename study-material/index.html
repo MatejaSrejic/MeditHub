@@ -414,6 +414,190 @@
 }
 
 
+/* ==========================================
+   COURSEBOOKS
+   ========================================== */
+
+.coursebooks-section {
+  max-width: 1100px;
+  margin: 4rem auto 0;
+}
+
+.coursebooks-heading {
+  margin-bottom: 1.75rem;
+}
+
+.coursebooks-heading h2 {
+  font-size: 1.8rem;
+  color: var(--primary, #0A2342);
+  margin: 0 0 1rem;
+}
+
+.coursebooks-intro {
+  color: var(--text-light, #64748b);
+  font-size: 0.95rem;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.coursebooks-status {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.coursebooks-status-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #e9f7fa;
+  color: var(--accent-dark, #087f92);
+  padding: 0.4rem 0.85rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.coursebooks-count {
+  color: var(--text-light, #64748b);
+  font-size: 0.8rem;
+}
+
+.coursebooks-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.coursebook-card {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr);
+  gap: 1.75rem;
+  padding: 2rem;
+  background: var(--white, #ffffff);
+  border: 1px solid var(--light-gray, #e2e8f0);
+  border-radius: var(--radius-lg, 14px);
+  box-shadow: var(--shadow-sm, 0 3px 12px rgba(10,35,66,0.05));
+  transition: var(--transition, all 0.25s ease);
+}
+
+.coursebook-card:hover {
+  border-color: var(--accent-light, #9ddce5);
+  box-shadow: var(--shadow-lg, 0 10px 28px rgba(10,35,66,0.1));
+}
+
+.coursebook-icon {
+  width: 90px;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e9f7fa;
+  color: var(--accent-dark, #087f92);
+  border-radius: 10px;
+  font-size: 2.5rem;
+}
+
+.coursebook-type {
+  color: var(--accent-dark, #087f92);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 0.65rem;
+}
+
+.coursebook-title {
+  color: var(--primary, #0A2342);
+  font-size: 1.4rem;
+  line-height: 1.4;
+  margin: 0 0 0.85rem;
+}
+
+.coursebook-authors {
+  color: var(--primary, #0A2342);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.7;
+  margin: 0 0 0.5rem;
+}
+
+.coursebook-institution {
+  color: var(--text-light, #64748b);
+  font-size: 0.85rem;
+  font-style: italic;
+  line-height: 1.7;
+  margin: 0 0 1.25rem;
+}
+
+.coursebook-meta {
+  color: var(--text-light, #64748b);
+  font-size: 0.8rem;
+  margin-bottom: 1.25rem;
+}
+
+.coursebook-meta i {
+  margin-right: 0.4rem;
+}
+
+.coursebook-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 0.85rem 1.3rem;
+  background: var(--primary, #0A2342);
+  color: #ffffff;
+  border-radius: var(--radius, 8px);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--transition, all 0.25s ease);
+}
+
+.coursebook-download:hover {
+  background: var(--accent-dark, #087f92);
+  color: #ffffff;
+}
+
+.coursebooks-note {
+  color: var(--text-light, #64748b);
+  font-size: 0.85rem;
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 750px) {
+  .coursebooks-section {
+    margin-top: 3rem;
+  }
+
+  .coursebook-card {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding: 1.75rem;
+  }
+
+  .coursebook-icon {
+    width: 65px;
+    height: 80px;
+    font-size: 1.8rem;
+  }
+
+  .coursebook-title {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 450px) {
+  .coursebook-download {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
 </style>
 </head>
 
