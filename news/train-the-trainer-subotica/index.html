@@ -1,1 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+  <title>MedIT-HuB Train-the-Trainer Event in Subotica | MedIT-HuB</title>
+
+  <meta
+    name="description"
+    content="The MedIT-HuB Train-the-Trainer event held in Subotica on 26–27 November 2026. Explore the event programme and download the available presentation materials."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&family=Outfit:wght@700;800;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+
+  <link
+    rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%230A2342'/><text x='50' y='67' font-size='54' text-anchor='middle' fill='white' font-family='Arial'>M</text></svg>"
+  />
+
+  <!-- Event-specific styles -->
+  <style>
+
+    .subotica-programme {
+      margin: 1.5rem 0 2.5rem;
+      border: 1px solid var(--light-gray);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .subotica-day-heading {
+      background: #0A2342;
+      color: #ffffff;
+      padding: 1.25rem 1.5rem;
+      font-size: 1.15rem;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+
+    .subotica-programme-row {
+      display: grid;
+      grid-template-columns: 120px minmax(0, 1fr);
+      gap: 1rem;
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--light-gray);
+      align-items: start;
+    }
+
+    .subotica-programme-row:nth-child(even) {
+      background: var(--off-white);
+    }
+
+    .subotica-programme-row:last-child {
+      border-bottom: none;
+    }
+
+    .subotica-time {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: #0A2342;
+      white-space: nowrap;
+    }
+
+    .subotica-session {
+      min-width: 0;
+      line-height: 1.7;
+      overflow-wrap: break-word;
+    }
+
+    .subotica-pdf-link {
+      display: block;
+      color: #2864b4 !important;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: underline !important;
+      text-underline-offset: 3px;
+      margin-top: 0.75rem;
+      line-height: 1.6;
+      overflow-wrap: break-word;
+    }
+
+    .subotica-pdf-link:hover {
+      color: #0A2342 !important;
+    }
+
+    .subotica-pdf-link i {
+      margin-right: 0.4rem;
+    }
+
+    .subotica-download-box {
+      margin: 3rem 0;
+      padding: 2rem;
+      background: var(--off-white);
+      border: 1px solid var(--light-gray);
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .subotica-download-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      background: #0A2342;
+      color: #ffffff !important;
+      font-weight: 700;
+      text-decoration: none !important;
+      padding: 1rem 1.75rem;
+      border-radius: 8px;
+      line-height: 1.5;
+      max-width: 100%;
+      box-sizing: border-box;
+      transition: background 0.2s ease;
+    }
+
+    .subotica-download-button:hover {
+      background: #2864b4;
+      color: #ffffff !important;
+    }
+
+    @media (max-width: 600px) {
+
+      .subotica-programme-row {
+        grid-template-columns: 1fr;
+        gap: 0.4rem;
+        padding: 1.15rem;
+      }
+
+      .subotica-day-heading {
+        padding: 1rem 1.15rem;
+        font-size: 1.05rem;
+      }
+
+      .subotica-time {
+        font-size: 0.85rem;
+      }
+
+      .subotica-session {
+        font-size: 0.95rem;
+      }
+
+      .subotica-pdf-link {
+        font-size: 0.9rem;
+      }
+
+      .subotica-download-box {
+        padding: 1.5rem 1rem;
+      }
+
+      .subotica-download-button {
+        width: 100%;
+        padding: 1rem;
+        font-size: 0.95rem;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+
+<!-- Navigation -->
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-container">
+
+    <a href="../../" class="nav-logo" aria-label="MedIT-HuB Home">
+      <img
+        src="../../assets/images/logo.png"
+        alt="MedIT-HuB Logo"
+        class="nav-logo-img"
+      />
+    </a>
+
+    <div class="nav-links" id="nav-links">
+      <a href="../../">Home</a>
+      <a href="../../about/">About</a>
+      <a href="../../partners/">Partners</a>
+      <a href="../../work-packages/">Work Packages</a>
+      <a href="../" class="active">News</a>
+      <a href="../../study-material/">Study Materials</a>
+      <a href="../../contact/" class="nav-cta">Contact</a>
+    </div>
+
+    <button
+      class="hamburger"
+      aria-label="Toggle menu"
+      aria-expanded="false"
+      aria-controls="nav-links"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+</nav>
+
+
+<!-- Page Header -->
+<header class="page-header" role="banner">
+  <div class="container">
+    <div class="page-header-content">
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span>›</span>
+        <a href="../">News</a>
+        <span>›</span>
+        <span>Train-the-Trainer Event in Subotica</span>
+      </nav>
+
+      <h1>
+        MedIT-HuB Train-the-Trainer Event in Subotica
+      </h1>
+
+      <p>
+        Competency-Based Learning and Digital Teaching in MedTech Education
+      </p>
+
+    </div>
+  </div>
+</header>
+
+
+<!-- Article -->
+<section
+  class="news-article-section"
+  style="background:var(--off-white); padding:5rem 0;"
+>
+
+  <div class="container">
+
+    <article
+      class="news-article"
+      style="
+        max-width:820px;
+        margin:0 auto;
+        background:var(--white);
+        border:1px solid var(--light-gray);
+        border-radius:var(--radius-lg);
+        overflow:hidden;
+        box-shadow:var(--shadow-sm);
+      "
+    >
+
+
+      <!-- Hero Image -->
+      <img
+        src="../../assets/images/subotica_header.png"
+        alt="MedIT-HuB Train-the-Trainer Event in Subotica"
+        style="
+          width:100%;
+          height:auto;
+          display:block;
+        "
+      />
+
+
+      <!-- Article Content -->
+      <div
+        class="news-article-content"
+        style="
+          padding:3rem;
+          font-size:1.05rem;
+          line-height:1.8;
+          color:var(--text);
+        "
+      >
+
+
+        <!-- Publication Date -->
+        <p
+          style="
+            color:var(--text-light);
+            font-size:0.95rem;
+            margin:0 0 1rem 0;
+          "
+        >
+          9 December 2026
+        </p>
+
+
+        <h2
+          style="
+            font-size:1.55rem;
+            line-height:1.4;
+            margin:0 0 1.5rem 0;
+          "
+        >
+          MedIT-HuB Train-the-Trainer Event in Subotica
+        </h2>
+
+
+        <!-- Lead -->
+        <p
+          style="
+            font-size:1.15rem;
+            line-height:1.8;
+            margin:0 0 1.5rem 0;
+          "
+        >
+          <strong>
+            On 26–27 November 2026, a two-day Train-the-Trainer
+            event was held in Subotica, Serbia, within the framework
+            of the MedIT-HuB Erasmus+ project, at the University of
+            Novi Sad Hungarian Language Teacher Training Faculty.
+          </strong>
+        </p>
+
+
+        <p style="margin:0 0 1.5rem 0;">
+          The programme focused on competency-based learning,
+          digital teaching methodologies and constructive alignment
+          in MedTech education, alongside four thematic areas:
+          bioinformatics, artificial intelligence in healthcare,
+          cybersecurity in MedTech and regulatory compliance in MedTech.
+        </p>
+
+
+        <p style="margin:0 0 1.5rem 0;">
+          The agenda for the second day included a review of the
+          first day's activities, participant feedback and next steps,
+          as well as a signing ceremony for Memoranda of Understanding
+          (MoUs) involving EDU-PORT and two higher education
+          institutions in Subotica.
+        </p>
+
+
+        <!-- Event Information -->
+        <div
+          style="
+            margin:2rem 0 2.5rem 0;
+            padding:1.5rem;
+            background:var(--off-white);
+            border-left:4px solid #2864b4;
+            border-radius:0 10px 10px 0;
+          "
+        >
+
+          <p style="margin:0 0 0.75rem 0;">
+            <strong>Event:</strong> Train the Trainers
+          </p>
+
+          <p style="margin:0 0 0.75rem 0;">
+            <strong>Date:</strong> 26–27 November 2026
+          </p>
+
+          <p style="margin:0 0 0.75rem 0;">
+            <strong>Venue:</strong> University of Novi Sad Hungarian
+            Language Teacher Training Faculty, Subotica
+          </p>
+
+          <p style="margin:0 0 0.75rem 0;">
+            <strong>Address:</strong> Strossmayer Street 11,
+            24000 Subotica, Serbia
+          </p>
+
+          <p style="margin:0;">
+            <strong>Project:</strong> MedIT-HuB | Erasmus+ KA220-HED
+            | 2025-1-HU01-KA220-HED-000361979
+          </p>
+
+        </div>
+
+
+        <!-- Event Programme -->
+        <h3
+          style="
+            margin-top:2.5rem;
+            margin-bottom:1rem;
+            font-size:1.35rem;
+          "
+        >
+          Event Programme and Presentation Materials
+        </h3>
+
+
+        <p style="margin:0 0 1.5rem 0;">
+          The planned event programme is presented below, together
+          with links to the available presentation materials.
+          Individual PDF files can be downloaded directly from
+          the corresponding programme sections.
+        </p>
+
+
+        <!-- Original Agenda Download -->
+        <p style="margin:0 0 2rem 0;">
+
+          <a
+            href="../../assets/documents/subotica-train-the-trainer/agenda.pdf"
+            class="subotica-pdf-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            download
+          >
+            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+            Download the Event Agenda (PDF)
+          </a>
+
+        </p>
+
+
+        <!-- DAY 1 -->
+        <div class="subotica-programme">
+
+          <div class="subotica-day-heading">
+            Day 1 | Thursday, 26 November 2026
+          </div>
+
+
+          <!-- Registration -->
+          <div class="subotica-programme-row">
+
+            <div class="subotica-time">
+              10:00–10:30
+            </div>
+
+            <div class="subotica-session">
+              Registration and welcome coffee
+            </div>
+
+          </div>
+
+
+          <!-- Opening Remarks -->
+          <div class="subotica-programme-row">
+
+            <div class="subotica-time">
+              10:30–11:00
+            </div>
+
+            <div class="subotica-session">
+              Opening remarks and introduction to the
+              MedIT-HuB Training of Instructors
+            </div>
+
+          </div>
+
+
+          <!-- Plenary Session -->
+          <div class="subotica-programme-row">
+
+            <div class="subotica-time">
+              11:00–12:30
+            </div>
+
+            <div class="subotica-session">
+
+              <strong>Plenary session</strong>
+
+              <p style="margin:0.4rem 0 0 0;">
+                Competency-based learning, digital teaching
+                methodologies and constructive alignment
+                in MedTech education
+              </p>
+
+              <a
+                href="../../assets/documents/subotica-train-the-trainer/blended-learning.pdf"
+                class="subotica-pdf-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                download
+              >
+                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+                Blended Learning (PDF)
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <!-- Lunch -->
+          <div class="subotica-programme-row">
+
+            <div class="subotica-time">
+              12:30–14:00
+            </div>
+
+            <div class="subotica-session">
+              Lunch and networking
+            </div>
+
+          </div>
+
+
+          <!-- Session 1 -->
+          <div class="subotica-programme-row">
+
+            <div class="subotica-time">
+              14:00–14:50
+            </div>
+
+            <div class="subotica-session">
+
+              <strong>Session 1 – Bioinformatics</strong>
+
+              <a
+                href="../../assets/documents/subotica-train-the-trainer/bioinformatics.pdf"
+                class="subotica-pdf-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                download
+              >
+                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+                Bioinformatics and Biomedical Instrumentation –
+                Chapters 8–11 (PDF)
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <!-- Session 2 -->
+          <div class="subotica-programme-row">
+
+            <div class="subotica-time">
+              14:50–15:40
+            </div>
+
+            <div class="subotica-session">
+
+              <strong>Session 2 – AI in Healthcare</strong>
+
+              <a
+                href="../../assets/documents/subotica-train-the-trainer/ai-in-healthcare.pdf"
+                class="subotica-pdf-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                download
+              >
+                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+                Artificial Intelligence (PDF)
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <!-- Coffee Break -->
+          <div class="subotica-programme-row">
+
+            <div class="subotica-time">
+              15:40–16:10
+            </div>
+
+            <div class="subotica-session">
+              Coffee break
+            </div>
+
+          </div>
+
+
+          <!-- Session 3 -->
+          <div class="subotica-programme-row">
+
+            <div class="subotica-time">
+              16:10–17:00
+            </div>
+
+            <div class="subotica-session">
+
+              <strong>Session 3 – Cybersecurity in MedTech</strong>
+
+              <a
+                href="../../assets/documents/subotica-train-the-trainer/data-and-cybersecurity-in-health.pdf"
+                class="subotica-pdf-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                download
+              >
+                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+                Data and Cybersecurity in Health –
+                Chapters 1–2 (PDF)
+              </a>
+
+              <a
+                href="../../assets/documents/subotica-train-the-trainer/cybersecurity-in-health.pdf"
+                class="subotica-pdf-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                download
+              >
+                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+                Cybersecurity in Health (PDF)
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <!-- Session 4 -->
+          <div class="subotica-programme-row">
+
+            <div class="subotica-time">
+              17:00–17:50
+            </div>
+
+            <div class="subotica-session">
+
+              <strong>Session 4 – Regulatory Compliance in MedTech</strong>
+
+              <a
+                href="../../assets/documents/subotica-train-the-trainer/regulatory-compliance.pdf"
+                class="subotica-pdf-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                download
+              >
+                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+                Regulatory Compliance (PDF)
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <!-- Day One Wrap-up -->
+          <div class="subotica-programme-row">
+
+            <div class="subotica-time">
+              17:50–18:10
+            </div>
+
+            <div class="subotica-session">
+              Questions, reflections and day-one wrap-up
+            </div>
+
+          </div>
+
+
+          <!-- Networking Dinner -->
+          <div class="subotica-programme-row">
+
+            <div class="subotica-time">
+              19:00
+            </div>
+
+            <div class="subotica-session">
+              Networking dinner
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- DAY 2 -->
+        <div class="subotica-programme">
+
+          <div class="subotica-day-heading">
+            Day 2 | Friday, 27 November 2026
+          </div>
+
+
+          <!-- Recap -->
+          <div class="subotica-programme-row">
+
+            <div class="subotica-time">
+              09:30–10:15
+            </div>
+
+            <div class="subotica-session">
+
+              <strong>Recap of Day 1</strong>
+
+              <p style="margin:0.4rem 0 0 0;">
+                Key takeaways, participant feedback and next steps
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <!-- Coffee Break -->
+          <div class="subotica-programme-row">
+
+            <div class="subotica-time">
+              10:15–10:30
+            </div>
+
+            <div class="subotica-session">
+              Coffee break
+            </div>
+
+          </div>
+
+
+          <!-- MoU Signing -->
+          <div class="subotica-programme-row">
+
+            <div class="subotica-time">
+              10:30–11:15
+            </div>
+
+            <div class="subotica-session">
+
+              <strong>
+                Official Memoranda of Understanding (MoU)
+                signing ceremony
+              </strong>
+
+              <ul
+                style="
+                  list-style-type:disc;
+                  list-style-position:outside;
+                  padding-left:1.5rem;
+                  margin:0.75rem 0 0 0;
+                "
+              >
+
+                <li style="display:list-item; margin-bottom:0.5rem;">
+                  EDU-PORT – University of Novi Sad Hungarian
+                  Language Teacher Training Faculty, Subotica
+                </li>
+
+                <li style="display:list-item;">
+                  EDU-PORT – Subotica Tech College of Applied Sciences
+                </li>
+
+              </ul>
+
+            </div>
+
+          </div>
+
+
+          <!-- Closing Remarks -->
+          <div class="subotica-programme-row">
+
+            <div class="subotica-time">
+              11:15–11:30
+            </div>
+
+            <div class="subotica-session">
+              Closing remarks and group photo
+            </div>
+
+          </div>
+
+
+          <!-- City Tour -->
+          <div class="subotica-programme-row">
+
+            <div class="subotica-time">
+              11:30 onwards
+            </div>
+
+            <div class="subotica-session">
+              Guided city tour of Subotica
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- Additional Presentation Materials -->
+        <h3
+          style="
+            margin-top:2.5rem;
+            margin-bottom:1rem;
+            font-size:1.35rem;
+          "
+        >
+          Additional Presentation Materials
+        </h3>
+
+
+        <a
+          href="../../assets/documents/subotica-train-the-trainer/digital-health-innovation.pdf"
+          class="subotica-pdf-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          download
+        >
+          <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+          Digital Health Innovation (PDF)
+        </a>
+
+
+        <!-- Complete Presentation Collection -->
+        <div class="subotica-download-box">
+
+          <div
+            style="
+              color:#2864b4;
+              font-size:2.5rem;
+              margin-bottom:1rem;
+            "
+          >
+            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+          </div>
+
+          <h3
+            style="
+              margin:0 0 1rem 0;
+              font-size:1.35rem;
+              line-height:1.4;
+            "
+          >
+            Download the Complete Presentation Collection
+          </h3>
+
+          <p
+            style="
+              margin:0 0 1.5rem 0;
+              color:var(--text-light);
+            "
+          >
+            All available presentation materials from the MedIT-HuB
+            Train-the-Trainer event are also available for download
+            as a single compiled PDF document.
+          </p>
+
+          <a
+            href="../../assets/documents/subotica-train-the-trainer/all-presentations.pdf"
+            class="subotica-download-button"
+            target="_blank"
+            rel="noopener noreferrer"
+            download
+          >
+            <i class="fa-solid fa-download" aria-hidden="true"></i>
+            Download All Presentations (PDF)
+          </a>
+
+        </div>
+
+
+        <!-- Disclaimer -->
+        <div
+          style="
+            margin-top:3rem;
+            padding-top:2rem;
+            border-top:1px solid var(--light-gray);
+            text-align:center;
+          "
+        >
+
+          <p
+            style="
+              font-size:0.9rem;
+              line-height:1.6;
+              color:var(--text-light);
+              font-style:italic;
+              margin-bottom:1.5rem;
+            "
+          >
+            Funded by the European Union. Views and opinions expressed
+            are however those of the author(s) only and do not
+            necessarily reflect those of the European Union or the
+            European Education and Culture Executive Agency (EACEA).
+            Neither the European Union nor EACEA can be held
+            responsible for them.
+          </p>
+
+          <img
+            src="../../assets/images/funded-cofunded.png"
+            alt="Funded and co-funded by the European Union"
+            style="
+              max-width:260px;
+              width:100%;
+              height:auto;
+              display:block;
+              margin:0 auto;
+            "
+          />
+
+        </div>
+
+
+        <!-- Back to News -->
+        <div
+          style="
+            margin-top:2.5rem;
+            padding-top:1.5rem;
+            border-top:1px solid var(--light-gray);
+          "
+        >
+
+          <a
+            href="../"
+            style="
+              font-weight:600;
+              text-decoration:none;
+            "
+          >
+            ← Back to News
+          </a>
+
+        </div>
+
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+
+<!-- Footer -->
+<footer role="contentinfo">
+  <div class="container">
+
+    <div class="footer-eu-section">
+      <div class="footer-eu-inner">
+
+        <img
+          src="../../assets/images/funded-eu-neg.png"
+          alt="Funded by the EU"
+          class="footer-eu-emblem"
+        />
+
+        <div class="footer-eu-funding">
+
+          <p>
+            <strong>Disclaimer:</strong>
+            Funded by the European Union. Views and opinions expressed
+            are however those of the author(s) only and do not
+            necessarily reflect those of the European Union or the
+            European Education and Culture Executive Agency (EACEA).
+            Neither the European Union nor EACEA can be held
+            responsible for them.
+          </p>
+
+          <p>
+            <strong>Project Reference:</strong>
+            KA220-HED-4AF7F854 |
+            <strong>National Agency:</strong>
+            HU01 – Tempus Public Foundation
+          </p>
+
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+
+      <p>© 2026 MedIT-HuB. All rights reserved.</p>
+
+      <div class="footer-bottom-links">
+        <a href="../../privacy/">Terms &amp; Privacy</a>
+        <a href="../../privacy/#cookies">No Cookies</a>
+        <a href="../../privacy/#imprint">Imprint</a>
+      </div>
+
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="../../assets/js/main.js"></script>
+
+</body>
+</html>
